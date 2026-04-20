@@ -1,0 +1,112 @@
+/* Colors and theme variables */
+[data-bs-theme="dark"] {
+  --bs-body-bg:                  #0f1117;
+  --bs-body-bg-rgb:              15, 17, 23;
+  --bs-secondary-bg:             #22263a;
+  --bs-secondary-bg-rgb:         34, 38, 58;
+  --bs-tertiary-bg:              #1a1d27;
+  --bs-tertiary-bg-rgb:          26, 29, 39;
+  --bs-border-color:             #2e3250;
+  --bs-border-color-translucent: rgba(46, 50, 80, 0.35);
+  --bs-primary:                  #4f7cff;
+  --bs-primary-rgb:              79, 124, 255;
+  --bs-link-color:               #4f7cff;
+  --bs-link-hover-color:         #7f9fff;
+}
+
+:root {
+  --bg:          #0f1117;
+  --surface:     #1a1d27;
+  --surface-2:   #22263a;
+  --border:      #2e3250;
+  --accent:      #4f7cff;
+  --accent-dim:  #4f7cff22;
+  --success:     #34d399;
+  --danger:      #f87171;
+  --warning:     #fbbf24;
+  --text:        #e8eaf6;
+  --text-muted:  #6b7280;
+  --radius:      10px;
+  --radius-lg:   16px;
+  --shadow:      0 4px 24px rgba(0,0,0,0.4);
+}
+
+/* Primary button */
+.btn-primary {
+  --bs-btn-bg:               #4f7cff;
+  --bs-btn-border-color:     #4f7cff;
+  --bs-btn-hover-bg:         #3d6aff;
+  --bs-btn-hover-border-color:#3d6aff;
+  --bs-btn-active-bg:        #3d6aff;
+  --bs-btn-disabled-bg:      #4f7cff;
+  --bs-btn-disabled-border-color: #4f7cff;
+}
+
+/* Nav pills active */
+.nav-pills {
+  --bs-nav-pills-link-active-bg: #4f7cff;
+}
+
+/* Badges */
+.bg-primary { background-color: #4f7cff !important; }
+.text-primary { color: #4f7cff !important; }
+
+.badge-green  { background: #34d39922; color: var(--success); }
+.badge-red    { background: #f8717122; color: var(--danger); }
+.badge-blue   { background: var(--accent-dim); color: var(--accent); }
+.badge-yellow { background: #fbbf2422; color: var(--warning); }
+
+/* SVG icons */
+svg { display: block; }
+
+/* Sidebar */
+aside { overflow: hidden; }
+
+/* Calendar styles */
+.calendar-header {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  border-bottom: 1px solid var(--bs-border-color);
+}
+.calendar-day-header {
+  padding: 10px 0;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+}
+.calendar-cell {
+  min-height: 100px;
+  padding: 8px 6px;
+}
+.calendar-cell-today {
+  background: rgba(79, 124, 255, 0.1);
+}
+.calendar-day-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  font-size: 12px;
+}
+
+/* Chips for shift cells */
+.shift-chip {
+  border-radius: 4px;
+  padding: 3px 6px;
+  margin-bottom: 3px;
+  cursor: pointer;
+}
+.shift-chip-auto {
+  background: rgba(79, 124, 255, 0.15);
+  border: 1px solid rgba(79, 124, 255, 0.3);
+  color: #4f7cff;
+}
+.shift-chip-manual {
+  background: rgba(251, 191, 36, 0.15);
+  border: 1px solid rgba(251, 191, 36, 0.3);
+  color: #fbbf24;
+}
