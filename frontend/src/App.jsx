@@ -37,7 +37,7 @@ export default function App() {
               >
                 <CalendarDays size={16} color="#fff" />
               </div>
-              <span className="fw-bold ms-2">TexOps</span>
+              <span className="fw-bold ms-2">Manager</span>
               <button
                 onClick={() => setOpen(false)}
                 className="btn btn-outline-secondary ms-auto p-2"

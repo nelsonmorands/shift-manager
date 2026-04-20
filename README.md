@@ -1,4 +1,4 @@
-# Texops Manager – Documentación Técnica
+# Shift Manager – Documentación Técnica
 
 Sistema de Gestión de Turnos de Trabajo  
 
@@ -268,7 +268,7 @@ Browser → Nginx → React / Spring Boot → SQL Server
 ## Estructura del proyecto
 
 ```
-texops-manager/
+shift-manager/
 ├── backend/          ← Spring Boot (Maven)
 └── frontend/         ← React (Vite)
 ```
